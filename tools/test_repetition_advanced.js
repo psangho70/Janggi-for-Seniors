@@ -74,3 +74,4 @@ if (bestMove.fromX === 3 && bestMove.fromY === 5 && bestMove.toX === 4 && bestMo
   console.log('SUCCESS: 동일 장군 착수 (3, 5)->(4, 5)를 회피하고 다른 안전한 수를 선택했습니다!');
   console.log('선택된 착수:', `(${bestMove.fromX},${bestMove.fromY}) -> (${bestMove.toX},${bestMove.toY})`);
 }
+

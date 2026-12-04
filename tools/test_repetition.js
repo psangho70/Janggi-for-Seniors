@@ -83,3 +83,4 @@ if (bestMove.fromX === 4 && bestMove.fromY === 3 && bestMove.toX === 4 && bestMo
   console.log('SUCCESS: 2회 반복 후 3회차에서 동일 장군 (4, 3)->(4, 7)를 두지 않고 성공적으로 다른 수를 선택했습니다!');
   console.log('선택된 대체 착수:', `(${bestMove.fromX},${bestMove.fromY}) -> (${bestMove.toX},${bestMove.toY})`);
 }
+
